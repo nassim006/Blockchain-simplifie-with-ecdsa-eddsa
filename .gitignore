@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Private keys and certificates
+private_key*
+*.pem
+*.key
+
+# Blockchain local data
+blockchain_data/
+*.db
+*.sqlite3
+
+# Temporary files
+*.log
